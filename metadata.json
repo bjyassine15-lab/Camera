@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Cloud DVR",
+  "description": "An offline-first local RTSP camera recorder and resilient Telegram cloud uploader desktop app suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
